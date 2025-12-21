@@ -162,7 +162,7 @@ const raffaelVeneh = {
             styling: ["Tailwind CSS", "Bootstrap", "Sass", "Material UI"]
         },
         backEnd: {
-            nodeJS: ["Express.js", "NestJS"],
+            nodeJS: ["Express.js"],
             python: ["Flask", "Django", "FastAPI"],
             java: ["Spring Boot"]
         },
@@ -177,7 +177,7 @@ const raffaelVeneh = {
         },
         devOps: {
             containerization: ["Docker", "Kubernetes"],
-            ciCD: ["GitHub Actions", "Jenkins"],
+            ciCD: ["GitHub Actions"],
             cloud: ["AWS", "Heroku", "Vercel"]
         },
         tools: ["Git", "VS Code", "Postman", "Jupyter", "npm"]
