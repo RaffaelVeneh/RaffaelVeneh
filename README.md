@@ -85,8 +85,8 @@ const raffaelVeneh = {
     code: ["JavaScript", "Python", "Java", "HTML", "CSS"],
     technologies: {
         frontEnd: {
-            js: ["React", "Node.js"],
-            css: ["Bootstrap", "Tailwind"]
+            frameworks: ["React", "Node.js"],
+            styling: ["Bootstrap", "Tailwind CSS"]
         },
         backEnd: {
             js: ["Node.js", "Express"],
@@ -94,7 +94,7 @@ const raffaelVeneh = {
         },
         machineLearning: ["TensorFlow", "Neural Networks", "Deep Learning"],
         databases: ["MongoDB", "MySQL"],
-        misc: ["Git", "GitHub Actions", "Docker"]
+        devOps: ["Git", "GitHub Actions", "Docker"]
     },
     currentFocus: "Building innovative web applications and exploring AI/ML",
     funFact: "I believe technology can solve real-world problems!"
