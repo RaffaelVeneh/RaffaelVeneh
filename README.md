@@ -1,233 +1,144 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Raffael%20Veneh&fontSize=80&fontAlignY=35&animation=twinkling&fontColor=ffffff"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:4F46E5,100:06B6D4&height=190&section=header&text=Raffael%20Vincent&fontSize=64&fontAlignY=35&desc=Full-Stack%20%7C%20Mobile%20%7C%20Systems%20%26%20AI%20Engineer&descAlignY=58&descSize=18&animation=fadeIn&fontColor=ffffff" width="100%" />
 </div>
 
 <div align="center">
-  
-  [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+%F0%9F%92%BB;Machine+Learning+Enthusiast+%F0%9F%A4%96;UI%2FUX+Designer+%F0%9F%8E%A8;Open+Source+Contributor+%F0%9F%8C%9F)](https://git.io/typing-svg)
-  
-  ![Profile Views](https://komarev.com/ghpvc/?username=RaffaelVeneh&color=blueviolet&style=for-the-badge)
-  [![GitHub followers](https://img.shields.io/github/followers/RaffaelVeneh?label=Followers&style=for-the-badge&logo=github&color=blue)](https://github.com/RaffaelVeneh)
-  [![GitHub Stars](https://img.shields.io/github/stars/RaffaelVeneh?label=Stars&style=for-the-badge&logo=github&color=yellow)](https://github.com/RaffaelVeneh)
-  
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=650&lines=Full-Stack+Web+%26+Mobile+Developer;Server+Infrastructure+%26+DevOps+Engineer;LLM+Workflow+%26+Automation+Builder;Computer+Vision+%26+Real-Time+Systems" alt="Typing SVG" />
+  </a>
+
+  <br />
+
+  <a href="https://vincentrafnh.dev">
+    <img src="https://img.shields.io/badge/Portfolio-vincentrafnh.dev-4F46E5?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/raffael-vincent-nathaniel-handoko-6b8462324">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:raffael.vincent2019@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=RaffaelVeneh&color=06B6D4&style=for-the-badge" alt="Profile Views" />
 </div>
 
-## 🚀 About Me
+---
 
-I'm a passionate **Full Stack Developer** and **Machine Learning Enthusiast** with a strong focus on creating innovative solutions through technology. I enjoy building web applications, exploring AI/ML technologies, and working on projects that make a positive impact.
+## 👋 About Me
 
-- 🔭 **Current Focus**: Web Development, UI/UX Design, and Machine Learning
-- 🌱 **Learning**: Advanced Neural Networks, Modern Web Frameworks, and Cloud Technologies
-- 💡 **Interests**: Carbon Tracking Applications, Food Tech AI, Real-time Data Visualization
-- 🎯 **Goal**: Contributing to open-source projects and building sustainable tech solutions
-- 📫 **Reach me**: [GitHub](https://github.com/RaffaelVeneh)
+I'm **Raffael Vincent Nathaniel Handoko** (`RaffaelVeneh`), an Informatics Engineering Education undergraduate focused on **web & mobile engineering, production server infrastructure, process automation, and practical AI/LLM integration**.
+
+I build and maintain institutional-scale systems—ranging from high-volume student data validation pipelines and production Linux/Docker servers to real-time mobile ecosystems and computer-vision instrumentation.
+
+- 🏗️ **Systems & Leadership:** Vice Coordinator (2026) & Coordinator-Elect (2027) of the Systems Team at **PKM Center UNY**; RnD Division at **INFINITE UNY**
+- ⚙️ **What I Build:** Full-stack platforms (React, Laravel, Node.js), cross-platform mobile apps (Flutter, React Native), LLM-assisted automation workflows, and real-time systems (WebSocket, Redis, Kafka)
+- 🎓 **Recognition:** Bank Indonesia **GenBI** Scholar (2026) & **PPK Ormawa / ABDIDAYA** National Finalist (2026)
+- 🌐 **Portfolio:** [vincentrafnh.dev](https://vincentrafnh.dev)
+
+---
+
+## 💼 Experience & Key Systems
+
+| Role / Project | Period | Highlights |
+| :--- | :---: | :--- |
+| **Systems Team — PKM Center UNY**<br>*(Staff → Vice Coord → Coord-Elect)* | 2025 – Present | Rebuilding **SRGate** and operating internal PKM & LIDM servers serving tens of thousands of students and thousands of annual submissions. Built an **LLM-based digital mentor** for team onboarding and cross-platform sync automation scripts. |
+| **Developer — SEGARA Sidoagung**<br>*(PPK Ormawa)* | 2025 – 2026 | Built an aquaculture supply-chain ecosystem: **Flutter** mobile app, **React + Laravel** monitoring dashboard, **WebSocket + Redis** live updates, interactive **GIS** pond mapping, **Meta WhatsApp Cloud API** OTP/ticketing, race-condition-safe order allocation, and Dockerized MySQL production deployment (Play Store & Kominfo server). |
+| **Systems Team — SIMKATMAWA & PRESMA** | 2026 | Built **LLM-powered validation & upload automation tools** to clean, verify, and process datasets spanning tens of thousands of student achievement records against national standards. |
+| **Web Developer — SDGs UNY** | 2026 – Present | Rebuilt and modernized the institutional SDGs web platform and data presentation architecture. |
+| **RnD Division — INFINITE UNY** | 2025 – Present | Manage and develop organizational platforms (`unyku.id`, GEMASTIK, Kopma) alongside domain, hosting, and server infrastructure services. |
+| **LO Programmer — KJI-KBGI National Finals** | Nov 2025 | Engineered real-time shake-table (*Meja Getar*) data acquisition and **OpenCV** vibration analysis software for technical judging of 34 teams from 24 universities. |
+
+---
+
+## 🚀 Selected Repositories
+
+| Project | Stack | Description |
+| :--- | :--- | :--- |
+| **[📊 Detector Getaran](https://github.com/RaffaelVeneh/detector-getaran)** | JavaScript, Real-Time Data | Real-time vibration monitoring and visualization interface for sensor & hardware acquisition. |
+| **[🌿 CarbonTrack](https://github.com/RaffaelVeneh/CarbonTrack)** | JavaScript, Full-Stack | Web application for tracking carbon footprints and sustainability metrics. |
+| **[🍔 FoodLover.AI](https://github.com/RaffaelVeneh/FoodLover.AI)** | Python, ML / Neural Networks | AI-powered food analysis and recommendation assistant. |
 
 ---
 
 ## 🛠️ Tech Stack
 
+**Languages**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Assembly x86](https://img.shields.io/badge/Assembly_x86-4D4D4D?style=for-the-badge)
+
+**Web & Mobile**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+![Drupal](https://img.shields.io/badge/Drupal-0678BE?style=for-the-badge&logo=drupal&logoColor=white)
+![WebSocket](https://img.shields.io/badge/WebSocket-010101?style=for-the-badge)
+
+**Databases, Caching & Search**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Meilisearch](https://img.shields.io/badge/Meilisearch-FF5CAA?style=for-the-badge&logo=meilisearch&logoColor=white)
+
+**AI, Computer Vision & Automation**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![LLM Engineering](https://img.shields.io/badge/LLM_Integration-6366F1?style=for-the-badge)
+![Google Apps Script](https://img.shields.io/badge/Apps_Script-4285F4?style=for-the-badge&logo=googleappsscript&logoColor=white)
+
+**Cloud, DevOps & Security**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflareworkers&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=for-the-badge)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge&logo=owasp&logoColor=white)
+
+---
+
+## 🏆 Achievements & Recognition
+
+- 🎓 **GenBI Scholarship Recipient** — Bank Indonesia (2026)
+- 🏅 **National Finalist (ABDIDAYA) & National Funding Grantee** — PPK Ormawa (2026)
+- 💻 **Competitor** — Hackathon X DIGDAYA Bank Indonesia (2026), ARKAVIDIA (2026), Techcomfest Web Developer (2025)
+- 📐 **Semifinalist** — LSM XXXII Mathematics Competition (2024)
+- ♟️ **1st Place (District) & 2nd Place (Provincial)** — PKM Chess (2024)
+
+---
+
+## 📊 GitHub Overview
+
 <div align="center">
-
-### Programming Languages
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-007396?style=for-the-badge&logo=java&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### Frontend Development
-![React](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?style=for-the-badge&logo=vue.js&logoColor=white)
-![Redux](https://img.shields.io/badge/-Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Sass](https://img.shields.io/badge/-Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
-![Material UI](https://img.shields.io/badge/-Material_UI-0081CB?style=for-the-badge&logo=material-ui&logoColor=white)
-
-### Backend Development
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/-Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Django](https://img.shields.io/badge/-Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/-Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/-Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-
-### Machine Learning & AI
-![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Keras](https://img.shields.io/badge/-Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![scikit--learn](https://img.shields.io/badge/-scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/-Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/-NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-
-### Databases
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/-Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-
-### DevOps & Tools
-![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![AWS](https://img.shields.io/badge/-AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Heroku](https://img.shields.io/badge/-Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white)
-![Vercel](https://img.shields.io/badge/-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
-### Development Tools
-![VS Code](https://img.shields.io/badge/-VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/-IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white)
-![PyCharm](https://img.shields.io/badge/-PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white)
-![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![npm](https://img.shields.io/badge/-npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
-
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=RaffaelVeneh&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RaffaelVeneh&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <br />
+  <img src="https://streak-stats.demolab.com?user=RaffaelVeneh&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 ---
 
-## 📊 GitHub Statistics
-
 <div align="center">
-  
-  ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=RaffaelVeneh&show_icons=true&theme=radical&hide_border=true&count_private=true)
-  
-  ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=RaffaelVeneh&layout=compact&theme=radical&hide_border=true)
-  
-  ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=RaffaelVeneh&theme=radical&hide_border=true)
-  
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-  
-  ![Trophy](https://github-profile-trophy.vercel.app/?username=RaffaelVeneh&theme=radical&no-frame=true&no-bg=false&margin-w=4&row=1)
-  
-</div>
-
----
-
-## 📈 Contribution Graph
-
-<div align="center">
-  
-  ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=RaffaelVeneh&theme=react-dark&hide_border=true&area=true)
-  
-</div>
-
----
-
-## 🌟 Featured Projects
-
-### [🌿 CarbonTrack](https://github.com/RaffaelVeneh/CarbonTrack)
-A JavaScript-based application for tracking carbon emissions and promoting environmental awareness.
-- **Tech**: JavaScript
-- **Focus**: Environmental Sustainability, Data Tracking
-
-### [🍔 FoodLover.AI](https://github.com/RaffaelVeneh/FoodLover.AI)
-ML-based AI assistant with Neural Network functionality for food recommendations and analysis.
-- **Tech**: Python, Machine Learning, Neural Networks
-- **Focus**: Artificial Intelligence, Food Technology
-
-### [📊 Detector Getaran](https://github.com/RaffaelVeneh/detector-getaran)
-Real-time vibration displayer for monitoring and visualizing sensor data.
-- **Tech**: JavaScript
-- **Focus**: Real-time Data, IoT
-
-### [🎨 Kelompok1-UI-UX-E2](https://github.com/RaffaelVeneh/kelompok1-UI-UX-E2)
-UI/UX design project demonstrating modern web design principles and user experience optimization.
-- **Tech**: JavaScript
-- **Focus**: UI/UX Design, User Experience
-
----
-
-## 💼 What I'm Working On
-
-```javascript
-const raffaelVeneh = {
-    code: ["JavaScript", "TypeScript", "Python", "Java", "HTML", "CSS", "SQL"],
-    technologies: {
-        frontEnd: {
-            frameworks: ["React", "Next.js", "Vue.js"],
-            stateManagement: ["Redux", "Context API"],
-            styling: ["Tailwind CSS", "Bootstrap", "Sass", "Material UI"]
-        },
-        backEnd: {
-            nodeJS: ["Express.js"],
-            python: ["Flask", "Django", "FastAPI"],
-            java: ["Spring Boot"]
-        },
-        machineLearning: {
-            frameworks: ["TensorFlow", "PyTorch", "Keras"],
-            libraries: ["scikit-learn", "Pandas", "NumPy"],
-            focus: ["Neural Networks", "Deep Learning", "Computer Vision", "NLP"]
-        },
-        databases: {
-            sql: ["MySQL", "PostgreSQL"],
-            noSQL: ["MongoDB", "Redis", "Firebase"]
-        },
-        devOps: {
-            containerization: ["Docker", "Kubernetes"],
-            ciCD: ["GitHub Actions"],
-            cloud: ["AWS", "Heroku", "Vercel"]
-        },
-        tools: ["Git", "VS Code", "Postman", "Jupyter", "npm"]
-    },
-    architecture: ["RESTful APIs", "Microservices", "MVC", "Serverless"],
-    currentFocus: "Building innovative web applications and exploring AI/ML",
-    learning: "Advanced Cloud Architecture & Distributed Systems",
-    funFact: "I believe technology can solve real-world problems! 🚀"
-};
-```
-
----
-
-## 🌐 Connect With Me
-
-<div align="center">
-  
-  [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RaffaelVeneh)
-  [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/raffaelveneh)
-  [![Twitter](https://img.shields.io/badge/-Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/raffaelveneh)
-  [![Portfolio](https://img.shields.io/badge/-Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://raffaelveneh.dev)
-  [![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@raffaelveneh.dev)
-  
-</div>
-
-### 💡 Open For
-
-I'm always interested in collaborating on innovative projects, especially those related to:
-- 🌐 **Web Development** (Frontend & Backend)
-- 🤖 **Machine Learning & AI**
-- 🎨 **UI/UX Design**
-- 🌱 **Sustainable Technology Solutions**
-- 🚀 **Open Source Projects**
-- 📱 **Mobile App Development**
-
-Feel free to reach out if you want to collaborate or just chat about technology!
-
----
-
-<div align="center">
-  
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
-  
-  ### 💻 Thanks for visiting! 
-  
-  ![Made with Love](https://img.shields.io/badge/Made%20with-❤️-red?style=for-the-badge)
-  ![Powered by Coffee](https://img.shields.io/badge/Powered%20by-☕-brown?style=for-the-badge)
-  
-  ### ⭐️ From [RaffaelVeneh](https://github.com/RaffaelVeneh)
-  
-  *"Code is poetry written in logic"*
-  
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:4F46E5,100:0F172A&height=100&section=footer" width="100%" />
 </div>
